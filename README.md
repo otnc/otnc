@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&width=300&lines=Hi+there%2C+I'm+otoneko.;Full-stack%3F+developer;Funny+OSS+developer;OSS+contributor;Developer+community+staff" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&width=300&lines=Hi+there%2C+I'm+otoneko.;Half-stack%3F+developer;Funny+OSS+developer;OSS+contributor;Developer+community+staff" alt="Typing SVG" />
 
 I'm swimming in the ocean, forever and ever...
 
@@ -32,22 +32,6 @@ Portfolio: https://otoneko.cat / https://montblank.fun
 Team: [@oto-home](https://github.com/oto-home) / Personal: [@oto-lab](https://github.com/oto-lab)
 
 ![Skills](https://skillicons.dev/icons?i=js,ts,html,css,coffeescript,py,ruby,go,react,nodejs,astro,svelte\&theme=dark)
-
-</div>
-
-## Projects
-
-Organizations I run for my main OSS projects.
-
-- **[Purus](https://github.com/puruslang)**: A programming language you can write without the Shift key. It compiles to JavaScript ([purus.work](https://purus.work/))
-- **[OpenMiQ](https://github.com/OpenMiQ)**: Make it a Quote bots for Discord and Misskey, a self-hostable API, and [makeitaquote](https://www.npmjs.com/package/makeitaquote), the library that draws the quote images
-- **[Milkee](https://github.com/coffeescript-milkee)**: A build tool for CoffeeScript, configured with a single `coffee.config.cjs`, and its plugins ([milkee.org](https://milkee.org))
-- **[Funmary](https://github.com/funmary-app)**: A web app for students at Future University Hakodate that puts class cancellations, make-up classes and room changes onto their own timetable ([funmary.app](https://funmary.app))
-- **[Indentier](https://github.com/indentier)**: A silly formatter that hides `{`, `}`, `;` and trailing `,` in the right margin, so curly-brace languages look like Python or Ruby ([indentier.github.io](https://indentier.github.io/))
-
-<div align="center">
-
-<a href="https://github.com/puruslang"><img src="https://github.com/puruslang.png?size=160" alt="Purus" width="80" /></a> <a href="https://github.com/OpenMiQ"><img src="https://github.com/OpenMiQ.png?size=160" alt="OpenMiQ" width="80" /></a> <a href="https://github.com/coffeescript-milkee"><img src="https://github.com/coffeescript-milkee.png?size=160" alt="Milkee" width="80" /></a> <a href="https://github.com/funmary-app"><img src="https://github.com/funmary-app.png?size=160" alt="Funmary" width="80" /></a> <a href="https://github.com/indentier"><img src="https://github.com/indentier.png?size=160" alt="Indentier" width="80" /></a>
 
 </div>
 
@@ -78,33 +62,29 @@ Issuer:
 - <https://twitter.com/mimifuwacc/status/2037864351907107222> (@mimifuwacc)
 - <https://twitter.com/rin_montblank/status/2097596799540432933> (@rin\_montblank)
 
-## Recent activity
+<details>
 
-<!-- activity:start -->
+<summary><b>Projects</b>: organizations I run for my main OSS projects</summary>
 
-- 🟣 [Outline the tray icon's number so it can be larger](https://github.com/otnc/Volm/pull/8) - otnc/Volm
-- 🟣 [Draw the tray icon after the app icon: scale, number and speaker](https://github.com/otnc/Volm/pull/7) - otnc/Volm
-- 🟣 [Describe installing from the releases instead of saying there are none](https://github.com/otnc/Volm/pull/6) - otnc/Volm
-- 🟣 [Control the microphone: hotkeys, tray menu and input device](https://github.com/otnc/Volm/pull/5) - otnc/Volm
-- 🟣 [Speed up the volume on a quick wheel, and step 1% with Shift](https://github.com/otnc/Volm/pull/4) - otnc/Volm
-
-<!-- activity:end -->
-
-## Community
-
-Tech topics & chat. I'm a staff of Evex Developers (left), and Oto Home is my own (right).
+- **[Purus](https://github.com/puruslang)**: A programming language you can write without the Shift key. It compiles to JavaScript ([purus.work](https://purus.work/))
+- **[OpenMiQ](https://github.com/OpenMiQ)**: Make it a Quote bots for Discord and Misskey, a self-hostable API, and [makeitaquote](https://www.npmjs.com/package/makeitaquote), the library that draws the quote images
+- **[Milkee](https://github.com/coffeescript-milkee)**: A build tool for CoffeeScript, configured with a single `coffee.config.cjs`, and its plugins ([milkee.org](https://milkee.org))
+- **[Funmary](https://github.com/funmary-app)**: A web app for students at Future University Hakodate that puts class cancellations, make-up classes and room changes onto their own timetable ([funmary.app](https://funmary.app))
+- **[Indentier](https://github.com/indentier)**: A silly formatter that hides `{`, `}`, `;` and trailing `,` in the right margin, so curly-brace languages look like Python or Ruby ([indentier.github.io](https://indentier.github.io/))
 
 <div align="center">
 
-<img src="https://discordapp.com/api/guilds/1255359848644608035/widget.png?style=banner4" alt="Evex Developers" width="300px"> <img src="https://discordapp.com/api/guilds/1369635074395344998/widget.png?style=banner4" alt="Oto Home" width="300px">
+<a href="https://github.com/puruslang"><img src="https://github.com/puruslang.png?size=96" alt="Purus" width="48" /></a> <a href="https://github.com/OpenMiQ"><img src="https://github.com/OpenMiQ.png?size=96" alt="OpenMiQ" width="48" /></a> <a href="https://github.com/coffeescript-milkee"><img src="https://github.com/coffeescript-milkee.png?size=96" alt="Milkee" width="48" /></a> <a href="https://github.com/funmary-app"><img src="https://github.com/funmary-app.png?size=96" alt="Funmary" width="48" /></a> <a href="https://github.com/indentier"><img src="https://github.com/indentier.png?size=96" alt="Indentier" width="48" /></a>
 
 </div>
+
+</details>
 
 ## Support me!
 
 <div align="center">
 
-<a href="https://github.com/sponsors/otnc" target="_blank"><img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" height="48" /></a> <a href="https://www.buymeacoffee.com/devuloper" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48" /></a> <a href="https://ko-fi.com/E1E41LY2C9" target="_blank"><img src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com" height="48" /></a>
+<a href="https://github.com/sponsors/otnc"><img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" height="48" /></a> <a href="https://www.buymeacoffee.com/devuloper"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48" /></a> <a href="https://ko-fi.com/E1E41LY2C9"><img src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com" height="48" /></a>
 
 </div>
 
@@ -120,6 +100,10 @@ Tech topics & chat. I'm a staff of Evex Developers (left), and Oto Home is my ow
 <details>
 
 <summary>More</summary>
+
+Tech topics & chat. I'm on the staff of Evex Developers (left), and Oto Home is my own (right).
+
+<img src="https://discordapp.com/api/guilds/1255359848644608035/widget.png?style=banner4" alt="Evex Developers" width="300"> <img src="https://discordapp.com/api/guilds/1369635074395344998/widget.png?style=banner4" alt="Oto Home" width="300">
 
 <a href="https://commit-history.com/otnc">
   <picture>

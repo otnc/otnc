@@ -36,12 +36,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Update recent activity
-        continue-on-error: true
-        run: node scripts/recent-activity.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Build README with kiritan
         run: npx kiritan build
 
