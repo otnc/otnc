@@ -64,7 +64,7 @@ Issuer:
 
 **Projects**: organizations I run for my main OSS projects
 
-- **[BetterLib](https://github.com/betterlib)**: Better libraries, openly shared. A home for my own libraries moved over from my personal account
+- **[BetterLib](https://github.com/betterlib)**: General-purpose libraries I build and share openly
 - **[Purus](https://github.com/puruslang)**: A programming language you can write without the Shift key. It compiles to JavaScript ([purus.work](https://purus.work/))
 - **[OpenMiQ](https://github.com/OpenMiQ)**: Make it a Quote bots for Discord and Misskey, a self-hostable API, and [makeitaquote](https://www.npmjs.com/package/makeitaquote), the library that draws the quote images
 - **[Milkee](https://github.com/coffeescript-milkee)**: A build tool for CoffeeScript, configured with a single `coffee.config.cjs`, and its plugins ([milkee.org](https://milkee.org))

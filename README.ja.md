@@ -64,7 +64,7 @@ I'm swimming in the ocean, forever and ever...
 
 **プロジェクト**: メインの OSS を置いている Organization
 
-- **[BetterLib](https://github.com/betterlib)**: 個人アカウントから移している自作ライブラリの置き場
+- **[BetterLib](https://github.com/betterlib)**: 自作の汎用ライブラリを公開している場所
 - **[Purus](https://github.com/puruslang)**: Shift キーを押さずに書けるプログラミング言語. JavaScript にコンパイルされます ([purus.work](https://purus.work/))
 - **[OpenMiQ](https://github.com/OpenMiQ)**: Discord と Misskey で使える Make it a Quote の Bot と, セルフホストできる API, 引用画像を描くライブラリ [makeitaquote](https://www.npmjs.com/package/makeitaquote)
 - **[Milkee](https://github.com/coffeescript-milkee)**: `coffee.config.cjs` 1 つで設定できる CoffeeScript のビルドツールと, そのプラグイン ([milkee.org](https://milkee.org))
