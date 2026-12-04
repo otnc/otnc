@@ -97,7 +97,7 @@ Issuer:
 :::kiritan{locale=en}
 **Projects**: organizations I run for my main OSS projects
 
-- **[BetterLib](https://github.com/betterlib)**: Better libraries, openly shared
+- **[betterlib](https://github.com/betterlib)**: Better libraries, openly shared
 - **[Purus](https://github.com/puruslang)**: A programming language you can write without the Shift key. It compiles to JavaScript ([purus.work](https://purus.work/))
 - **[OpenMiQ](https://github.com/OpenMiQ)**: Make it a Quote bots for Discord and Misskey, a self-hostable API, and [makeitaquote](https://www.npmjs.com/package/makeitaquote), the library that draws the quote images
 - **[Milkee](https://github.com/coffeescript-milkee)**: A build tool for CoffeeScript, configured with a single `coffee.config.cjs`, and its plugins ([milkee.org](https://milkee.org))
@@ -108,7 +108,7 @@ Issuer:
 :::kiritan{locale=ja}
 **プロジェクト**: メインの OSS を置いている Organization
 
-- **[BetterLib](https://github.com/betterlib)**: より良いライブラリを, オープンに共有
+- **[betterlib](https://github.com/betterlib)**: より良いライブラリを, オープンに共有
 - **[Purus](https://github.com/puruslang)**: Shift キーを押さずに書けるプログラミング言語. JavaScript にコンパイルされます ([purus.work](https://purus.work/))
 - **[OpenMiQ](https://github.com/OpenMiQ)**: Discord と Misskey で使える Make it a Quote の Bot と, セルフホストできる API, 引用画像を描くライブラリ [makeitaquote](https://www.npmjs.com/package/makeitaquote)
 - **[Milkee](https://github.com/coffeescript-milkee)**: `coffee.config.cjs` 1 つで設定できる CoffeeScript のビルドツールと, そのプラグイン ([milkee.org](https://milkee.org))
@@ -118,7 +118,7 @@ Issuer:
 
 <div align="center">
 
-<a href="https://github.com/betterlib"><img src="https://github.com/betterlib.png?size=96" alt="BetterLib" width="48" /></a> <a href="https://github.com/puruslang"><img src="https://github.com/puruslang.png?size=96" alt="Purus" width="48" /></a> <a href="https://github.com/OpenMiQ"><img src="https://github.com/OpenMiQ.png?size=96" alt="OpenMiQ" width="48" /></a> <a href="https://github.com/coffeescript-milkee"><img src="https://github.com/coffeescript-milkee.png?size=96" alt="Milkee" width="48" /></a> <a href="https://github.com/funmary-app"><img src="https://github.com/funmary-app.png?size=96" alt="Funmary" width="48" /></a> <a href="https://github.com/indentier"><img src="https://github.com/indentier.png?size=96" alt="Indentier" width="48" /></a>
+<a href="https://github.com/betterlib"><img src="https://github.com/betterlib.png?size=96" alt="betterlib" width="48" /></a> <a href="https://github.com/puruslang"><img src="https://github.com/puruslang.png?size=96" alt="Purus" width="48" /></a> <a href="https://github.com/OpenMiQ"><img src="https://github.com/OpenMiQ.png?size=96" alt="OpenMiQ" width="48" /></a> <a href="https://github.com/coffeescript-milkee"><img src="https://github.com/coffeescript-milkee.png?size=96" alt="Milkee" width="48" /></a> <a href="https://github.com/funmary-app"><img src="https://github.com/funmary-app.png?size=96" alt="Funmary" width="48" /></a> <a href="https://github.com/indentier"><img src="https://github.com/indentier.png?size=96" alt="Indentier" width="48" /></a>
 
 </div>
 
